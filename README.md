@@ -20,12 +20,14 @@ An AI-based project that converts meeting audio and video recordings into text a
 - NLTK
 
 ## Project Workflow
-1. Upload meeting audio or video.
-2. Extract audio from video using FFmpeg.
-3. Convert speech into text using Whisper.
-4. Extract timestamped speech segments.
-5. Generate an overall meeting summary.
-6. Display important speech and discussion points.
+
+1.Upload a meeting audio or video file.
+2.Extract audio from video files when required.
+3.Transcribe speech using Whisper.
+4.Calculate meeting duration.
+5.Generate an extractive meeting summary.
+6.Display speech segments with timestamps.
+7.Save the results as a text report.
 
 ## Key Features
 - Audio-to-text transcription
@@ -34,18 +36,15 @@ An AI-based project that converts meeting audio and video recordings into text a
 - Meeting duration calculation
 - Overall meeting summarization
 - Important speech extraction
-- Planned speaker diarization
 
-## Speaker Identification
-Speaker diarization will identify who speaks when in a meeting. This feature is planned using pyannote.audio and Hugging Face.
+ #output
 
-## Expected Outputs
-- Complete meeting transcript
-- Overall meeting summary
-- Important discussion points
-- Timestamped speech segments
-- Meeting duration
-- Speaker-wise discussion after diarization is implemented
+Full meeting transcript
+Meeting summary
+Meeting duration
+Timestamped speech
+Downloadable text report
+
 
 ## Installation
 
@@ -55,15 +54,17 @@ pip install -r requirements.txt
 
 FFmpeg must also be available for video-to-audio conversion.
 
-## Future Enhancements
-- Speaker identification
-- Speaker-wise summaries
-- Automatic action-item extraction
-- Meeting decision tracking
-- Export reports as PDF or TXT
+Note
 
-## Project Status
-Currently under development.
+The summary uses extractive summarization. Speaker identification and speaker-wise analysis are not included in the current version.
+
+Author
+
+Maheswari R
+
+
+
+
 
 ## Author
 Maheswari R  
