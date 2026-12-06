@@ -1,17 +1,3 @@
-# Speech Recognition
 openai-whisper
-
-# Audio and Video Processing
-numpy
-torch
-torchaudio
-
-# Video Processing
-opencv-python
-
-# Text Summarization
 sumy
 nltk
-
-# Speaker Diarization (install when implementing)
-# pyannote.audio
