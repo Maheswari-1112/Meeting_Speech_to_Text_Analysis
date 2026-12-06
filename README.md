@@ -58,12 +58,16 @@ Note
 
 The summary uses extractive summarization. Speaker identification and speaker-wise analysis are not included in the current version.
 
-Author
+## Project Screenshots
 
-Maheswari R
+### Meeting Transcript
+![Meeting Transcript](meeting_transcript.png)
 
+### Meeting Summary
+![Meeting Summary](meeting_summary.png)
 
-
+### Timestamped Speech
+![Timestamped Speech](timestamped_speech.png)
 
 
 ## Author
